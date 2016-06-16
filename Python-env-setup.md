@@ -21,3 +21,12 @@ sudo pip install virtualenvwrapper
 >     `source /usr/local/bin/virtualenvwrapper.sh`
 
 > `fi`
+
+## 使用virtualenv
+virtualenv -p python3 testenv
+mkvirtualenv testenv
+workon testenv
+deactivate
+lsvirtualenv
+
+参考文档：[virtualenv 文档](https://virtualenvwrapper.readthedocs.io/en/latest/)
