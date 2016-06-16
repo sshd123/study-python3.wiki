@@ -13,14 +13,11 @@ sudo pip install virtualenvwrapper
 编辑 ~/.bash_profile，加入如下脚本：
 
 > `export WORKON_HOME=$HOME/.virtualenvs`
-***
 
 > `export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python`
 
 > `if [ -f /usr/local/bin/virtualenvwrapper.sh ]; then`
-***
 
 >     `source /usr/local/bin/virtualenvwrapper.sh`
-***
 
 > `fi`
