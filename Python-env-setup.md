@@ -29,4 +29,4 @@ workon testenv
 deactivate
 lsvirtualenv
 
-参考文档：[virtualenv 文档](https://virtualenvwrapper.readthedocs.io/en/latest/)
+参考文档：[virtualenvwrapper](https://virtualenvwrapper.readthedocs.io/en/latest/)
