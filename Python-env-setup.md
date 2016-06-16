@@ -18,6 +18,7 @@ sudo pip install virtualenvwrapper
 > `export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python`
 
 > `if [ -f /usr/local/bin/virtualenvwrapper.sh ]; then`
+***
 
 >     `source /usr/local/bin/virtualenvwrapper.sh`
 ***
